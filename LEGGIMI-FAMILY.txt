@@ -1,0 +1,57 @@
+BUDGENT FAMILY - attivazione (una volta sola, circa 10 minuti)
+===============================================================
+
+Budgent Family salva le spese di famiglia in un archivio online (Supabase,
+piano gratuito), cosi' due persone vedono gli stessi dati dal proprio telefono.
+Le spese della sezione "Personale" restano invece solo sul tuo telefono.
+
+1) CREA IL PROGETTO SUPABASE
+   - Vai su https://supabase.com, registrati e crea un "New project"
+     (nome: budgent, regione: Europe / Frankfurt, scegli una password del database).
+   - Aspetta 1-2 minuti che il progetto sia pronto.
+
+2) CREA LE TABELLE
+   - Menu a sinistra: SQL Editor > New query.
+   - Apri il file "supabase-setup.sql" (e' nello zip), copia tutto, incollalo e premi Run.
+   - Deve comparire "Success". Si puo' rieseguire senza perdere dati.
+
+3) ACCESSO CON EMAIL
+   - Authentication > Sign In / Providers > Email: lascialo attivo.
+   - Consigliato per una app di famiglia: disattiva "Confirm email",
+     cosi' l'account funziona subito.
+   - Se preferisci tenere la conferma via email: Authentication > URL Configuration
+     > Site URL = l'indirizzo dell'app (https://andreaaprile9571-png.github.io/budgent/).
+     Il link di conferma si apre in Safari: dopo averlo aperto, torna nell'app e accedi.
+
+4) COLLEGA L'APP
+   - Project Settings > API (o "API Keys"): copia "Project URL" e la chiave
+     PUBBLICA ("anon" oppure "publishable").
+   - Apri config.js con un editor di testo e incolla i due valori.
+     (In alternativa li puoi inserire nell'app, nella scheda Family, al primo avvio:
+     ma in quel caso anche l'altra persona dovra' inserirli.)
+   - NON usare mai la chiave "service_role" o "secret".
+   - Pubblica i file (oggi: repository GitHub budgent, si aggiorna da solo).
+
+5) USALA IN DUE
+   - Tu: apri Budgent > scheda Family > Crea account > Crea famiglia.
+     Compare un codice di 8 caratteri: mandalo all'altra persona.
+   - L'altra persona: apre lo stesso indirizzo dell'app sul suo telefono,
+     la aggiunge alla Home, scheda Family > Crea account > "Ho un codice".
+
+COME FUNZIONA
+   - Spesa "Divisa": la paga uno, viene divisa (50/50 di default, oppure in base
+     agli stipendi o con percentuali a scelta). L'app calcola chi deve a chi.
+   - Spesa "Personale": e' di una sola persona, ma la vedete entrambi nel resoconto.
+     Se uno paga una spesa personale dell'altro, finisce nel saldo.
+   - "Salda": registra un rimborso fatto davvero (bonifico, contanti...).
+   - Ognuno inserisce il proprio stipendio mese per mese; l'altro lo vede ma non
+     puo' modificarlo.
+   - Resoconto Excel/PDF in fondo alla scheda Family: per persona, quota di
+     famiglia, spese personali, categorie, movimenti e rimborsi.
+
+DA SAPERE
+   - Nel piano gratuito Supabase mette in pausa i progetti inattivi da piu' di una
+     settimana: se succede, entra nella dashboard Supabase e premi "Restore".
+   - Solo i membri della famiglia vedono i dati (regole di sicurezza nel database).
+     La chiave pubblica nel config.js puo' stare nel sito: da sola non da' accesso.
+   - La scheda Family serve la connessione internet.

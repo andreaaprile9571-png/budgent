@@ -1,0 +1,49 @@
+BUDGENT - web app installabile (iPhone e Android)
+=================================================
+
+Una web app va aperta da un indirizzo https: non si installa aprendo il file
+dal telefono. Bastano 2 minuti e un servizio gratuito.
+
+1) DOVE VIVE L'APP
+   Budgent e' pubblicata con GitHub Pages:
+   https://andreaaprile9571-png.github.io/budgent/
+   I file stanno nel repository github.com/andreaaprile9571-png/budgent:
+   ogni modifica caricata li' si pubblica da sola in 1-2 minuti, senza limiti.
+   (Funziona anche su qualsiasi altro hosting https: basta caricare tutti
+   i file nella stessa cartella.)
+
+2) INSTALLA SUL TELEFONO
+   iPhone (Safari):  apri l'indirizzo > tasto Condividi > "Aggiungi alla schermata Home"
+   Android (Chrome): apri l'indirizzo > menu (tre puntini) > "Installa app"
+                     (o "Aggiungi a schermata Home")
+
+   Comparirà l'icona della formica: si apre a schermo intero e funziona
+   anche senza connessione.
+
+3) I TUOI DATI
+   - Le spese restano salvate SOLO su quel telefono, dentro l'app.
+     Nessuno (nemmeno chi ospita il sito) le vede.
+   - Non sono collegate alla versione su claude.ai: sono due archivi separati.
+   - In fondo alla pagina c'è "I tuoi dati": usa "Esporta backup" ogni tanto
+     e "Importa backup" per spostarli su un altro telefono.
+   - Su iPhone usa l'app dall'icona sulla Home: i dati del sito aperto in
+     Safari e quelli dell'app installata sono separati.
+
+   Controllo rapido: apri https://TUO-INDIRIZZO/apple-touch-icon.png
+   Se vedi la formica, l'icona c'e'. Se vedi "Page not found", i file sono
+   finiti in una sottocartella: ricarica la cartella giusta.
+
+4) AGGIORNARE L'APP
+   Se cambi i file, caricali nel repository (o sullo stesso indirizzo) e in sw.js cambia
+   'budgent-v9' in 'budgent-v10', così i telefoni scaricano la nuova versione.
+
+5) RESOCONTO EXCEL / PDF
+   In fondo alla pagina scegli il periodo e tocca "Scarica Excel" o "Scarica PDF".
+   Su iPhone si apre il menu di condivisione: scegli "Salva su File" o l'app
+   con cui aprirlo. Funziona anche offline.
+
+6) BUDGENT FAMILY
+   Per le spese di famiglia condivise segui LEGGIMI-FAMILY.txt.
+
+Librerie: Chart.js (MIT), Supabase JS (MIT), ExcelJS (MIT), jsPDF (MIT), jsPDF-AutoTable (MIT):
+licenze in chart.js-LICENSE.md e nella cartella lib.
